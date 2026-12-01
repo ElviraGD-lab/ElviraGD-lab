@@ -6,9 +6,9 @@ Land surveyor by training, now building open tools where **forests, storms and p
 
 | Tool | What it answers | Status |
 |---|---|---|
-| [`canopy-growth`](https://github.com/ElviraGD-lab/canopy-growth) | How fast is the forest growing along the lines? (repeated PNOA LiDAR) | v0.1.0 · [DOI 10.5281/zenodo.23856842](https://doi.org/10.5281/zenodo.23856842) · QGIS plugin — March 2027 |
-| `storm-forest-damage` | Where did storms bring down forest — and where did the power go out? | June 2027 |
-| `powerline-treefall-risk` | Which line sections are most likely to be hit by falling trees in a storm? | in development |
+| [`canopy-growth`](https://github.com/ElviraGD-lab/canopy-growth) | How fast is the forest growing along the lines? (repeated PNOA LiDAR) | in development · v0.1.0 · [DOI 10.5281/zenodo.23856842](https://doi.org/10.5281/zenodo.23856842) |
+| `storm-forest-damage` | Where did storms bring down forest — and where did the power go out? | planned |
+| `powerline-treefall-risk` | Which line sections are most likely to be hit by falling trees in a storm? | planned |
 
 **Open books — [*From Field to Code*](https://elviragd-lab.github.io)** (ES / EN), nine books for field engineers moving into modern geo-engineering:
 - [PyQGIS from Scratch](https://elviragd-lab.github.io/field-to-code-pyqgis/)
